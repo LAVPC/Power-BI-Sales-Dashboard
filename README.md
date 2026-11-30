@@ -6,6 +6,9 @@ I created this interactive dashboard using Microsoft Power BI to explore mobile 
 
 The idea was to take raw sales data and turn it into an interactive dashboard where information can be explored easily.
 
+## 📸 Dashboard Preview
+
+![Mobile Sales Dashboard](Mobile_Sales_Dashboard.png)
 ## 🔍 What does this dashboard show?
 
 Here are some of the key things I explored:
